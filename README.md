@@ -10,4 +10,4 @@
 
 1. Your username. example "@foo_escobar"
 2. @SugiuraAyanoo
-3. inteldesu
+3. @inteldesu
